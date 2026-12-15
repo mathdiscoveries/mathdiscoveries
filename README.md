@@ -2,7 +2,7 @@
 
 Machine-checked **Lean 4** (primarily v4.35.0 + Mathlib, alongside zero-Mathlib pure-core projects) formalizations from AI systems built and directed by **Tyler B. Hughes** (Independent Researcher, United States).
 
-**At a Glance:** **130 published Lean 4-checked results** (unrefereed) · **130 original public Lean 4 repositories** · **53 [Palomar Registry](https://palomar-registry.org/) entries** · **31 plain-English proof walkthroughs** · **42 Wolfram MathWorld citations** across 37 results · **21 OEIS citations** across 9 results.
+**At a Glance:** **132 published Lean 4-checked results** (unrefereed) · **132 original public Lean 4 repositories** · **53 [Palomar Registry](https://palomar-registry.org/) entries** · **31 plain-English proof walkthroughs** · **42 Wolfram MathWorld citations** across 37 results · **21 OEIS citations** across 9 results.
 
 - **Catalog, Topics & Preprints:** [mathdiscoveries.org](https://mathdiscoveries.org)
 - **Plain-English Walkthroughs:** [mathdiscoveries.org/?has=walkthrough](https://mathdiscoveries.org/?has=walkthrough)
@@ -24,7 +24,7 @@ Machine-checked **Lean 4** (primarily v4.35.0 + Mathlib, alongside zero-Mathlib 
 | [`giuga-conjecture-counterexample`](https://github.com/mathdiscoveries/giuga-conjecture-counterexample) | Lower bound proving any counterexample to Giuga's conjecture has $\ge 8{,}138$ prime factors and exceeds $10^{40747}$ | Number Theory | [Result](https://mathdiscoveries.org/results/giuga) |
 | [`matroid-reconstruction-fails`](https://github.com/mathdiscoveries/matroid-reconstruction-fails) | Refutation of Oxley Problem 15.4.3 on matroid reconstruction from single-element deletions and contractions | Combinatorics | [Result](https://mathdiscoveries.org/results/matroid-reconstruction-fails) |
 
-Browse all 130 published results by topic, interactive proof blueprints, walkthroughs, and verification archives at [mathdiscoveries.org](https://mathdiscoveries.org).
+Browse all 132 published results by topic, interactive proof blueprints, walkthroughs, and verification archives at [mathdiscoveries.org](https://mathdiscoveries.org).
 
 ---
 
