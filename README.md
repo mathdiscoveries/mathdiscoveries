@@ -2,7 +2,7 @@
 
 Machine-checked **Lean 4** (primarily v4.35.0 + Mathlib, alongside zero-Mathlib pure-core projects) formalizations from AI systems built and directed by **Tyler B. Hughes** (Independent Researcher, United States).
 
-**At a Glance:** **173 published Lean 4-checked results** (unrefereed) · **173 original public Lean 4 repositories** · **63 [Palomar Registry](https://palomar-registry.org/) entries** · **31 plain-English proof walkthroughs** · **46 Wolfram MathWorld citations** across 41 results · **28 OEIS citations** across 13 results.
+**At a Glance:** **173 published Lean 4-checked results** (unrefereed) · **173 original public Lean 4 repositories** · **64 [Palomar Registry](https://palomar-registry.org/) entries** · **31 plain-English proof walkthroughs** · **46 Wolfram MathWorld citations** across 41 results · **28 OEIS citations** across 13 results.
 
 - **Catalog, Topics & Preprints:** [mathdiscoveries.org](https://mathdiscoveries.org)
 - **Plain-English Walkthroughs:** [mathdiscoveries.org/?has=walkthrough](https://mathdiscoveries.org/?has=walkthrough)
